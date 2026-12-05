@@ -1,0 +1,13 @@
+name: SpearDash
+version: 1.0.0
+main: com.example.speardash.SpearDashPlugin
+api-version: '1.21'
+commands:
+  speardash:
+    description: Manage and give custom Dash Spears
+    usage: /speardash <give|cd|power> [value]
+    permission: speardash.admin
+permissions:
+  speardash.admin:
+    description: Allows configuring and spawning SpearDash items
+    default: op
